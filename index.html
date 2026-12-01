@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Робота в Польщі — Тетяна Одінокова</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-main: #1a1a1a;
+            --text-muted: #555555;
+            --accent-pl: #dc143c;
+            --insta-gradient: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 20px 16px 50px;
+        }
+
+        .hero-card {
+            background: var(--card-bg);
+            border-radius: 24px;
+            padding: 32px 24px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            margin-bottom: 24px;
+            border-top: 6px solid var(--accent-pl);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #ffeef1;
+            color: var(--accent-pl);
+            font-weight: 700;
+            font-size: 13px;
+            padding: 6px 14px;
+            border-radius: 50px;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            line-height: 1.25;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        .btn-insta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            max-width: 360px;
+            background: var(--insta-gradient);
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            padding: 16px 24px;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(220, 39, 67, 0.3);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-insta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(220, 39, 67, 0.4);
+        }
+
+        .btn-insta:active {
+            transform: scale(0.98);
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin: 28px 0 14px;
+            padding-left: 4px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        .info-card {
+            background: var(--card-bg);
+            padding: 18px 20px;
+            border-radius: 18px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+
+        .icon {
+            font-size: 24px;
+            line-height: 1;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .info-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .cta-box {
+            background: #1a1a1a;
+            color: #ffffff;
+            border-radius: 24px;
+            padding: 28px 22px;
+            text-align: center;
+            margin-top: 28px;
+        }
+
+        .cta-box h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .cta-box p {
+            font-size: 14px;
+            color: #cccccc;
+            margin-bottom: 20px;
+        }
+
+        .handle {
+            display: block;
+            margin-top: 12px;
+            font-size: 13px;
+            color: #999999;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 28px;
+            font-size: 12px;
+            color: #888888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="hero-card">
+        <div class="badge">🇵🇱 Офіційне працевлаштування в Польщі</div>
+        <h1>Робота в Польщі: чесно як є</h1>
+        <p class="subtitle">
+            Супровід та актуальні вакансії від <strong>Тетяни Одінокової</strong>. 
+            Рекрутинг зсередини без рожевих окулярів та прихованих умов.
+        </p>
+        
+        <a href="https://www.instagram.com/tetiananikolenko.pl/" target="_blank" rel="noopener noreferrer" class="btn-insta">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            Перейти в Instagram
+        </a>
+        <span class="handle">@tetiananikolenko.pl</span>
+    </div>
+
+    <div class="section-title">Що ти знайдеш на сторінці:</div>
+    <div class="grid">
+        <div class="info-card">
+            <div class="icon">📄</div>
+            <div>
+                <h3>Перевірені вакансії</h3>
+                <p>Робота по <strong>Umowa o pracę</strong> та інших офіційних договорах з прозорою ставкою.</p>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🏙️</div>
+            <div>
+                <h3>Життя та адаптація</h3>
+                <p>Реальний досвід переїзду (зокрема Гданськ та інші міста), поради для тих, хто їде з дітьми або починає з нуля.</p>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">💬</div>
+            <div>
+                <h3>Чесний рекрутинг зсередини</h3>
+                <p>Розбір усіх нюансів працевлаштування, документів та умов праці без прикрас.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-box">
+        <h2>Потрібні деталі та актуальні місця?</h2>
+        <p>Усі свіжі вакансії, відеоогляди та зв'язок у Direct — на особистій сторінці в Instagram.</p>
+        
+        <a href="https://www.instagram.com/tetiananikolenko.pl/" target="_blank" rel="noopener noreferrer" class="btn-insta">
+            Дивитись подробиці в Instagram
+        </a>
+    </div>
+
+    <footer>
+        Інформаційна сторінка • Актуальні пропозиції у профілі @tetiananikolenko.pl
+    </footer>
+</div>
+
+</body>
+</html>
